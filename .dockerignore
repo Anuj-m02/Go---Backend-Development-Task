@@ -1,0 +1,10 @@
+.git
+.gitignore
+README.md
+.env
+.env.example
+*.md
+db/sqlc
+*.test
+coverage.out
+
